@@ -1,0 +1,128 @@
+================================
+     Welcome to LearnTrack
+ Student & Course Management
+================================
+
+========== LEARNTRACK MENU ==========
+1. Add Student
+2. List Students
+3. Add Course
+4. List Courses
+5. Enroll Student
+6. View Student Enrollments
+7. Complete Enrollment
+8. Cancel Enrollment
+0. Exit
+=====================================
+Enter your choice: 1
+
+--- ADD STUDENT ---
+Enter first name: Abinash
+Enter last name: Mishra
+Enter email (optional): abinash@gmail.com
+Enter batch: 2026-Java
+Student added successfully!
+Generated Student ID: 101
+
+========== LEARNTRACK MENU ==========
+1. Add Student
+2. List Students
+3. Add Course
+4. List Courses
+5. Enroll Student
+6. View Student Enrollments
+7. Complete Enrollment
+8. Cancel Enrollment
+0. Exit
+=====================================
+Enter your choice: 2
+
+---- STUDENT LIST ----
+101 | Student: Abinash Mishra | abinash@gmail.com | 2026-Java | Active
+
+========== LEARNTRACK MENU ==========
+1. Add Student
+2. List Students
+3. Add Course
+4. List Courses
+5. Enroll Student
+6. View Student Enrollments
+7. Complete Enrollment
+8. Cancel Enrollment
+0. Exit
+=====================================
+Enter your choice: 3
+
+--- ADD COURSE ---
+Enter course name: Java
+Enter description: Development
+Enter duration in weeks: 8
+Course added successfully!
+Generated Course ID: 501
+
+========== LEARNTRACK MENU ==========
+1. Add Student
+2. List Students
+3. Add Course
+4. List Courses
+5. Enroll Student
+6. View Student Enrollments
+7. Complete Enrollment
+8. Cancel Enrollment
+0. Exit
+=====================================
+Enter your choice: 4
+
+---- COURSE LIST ----
+501 | Java | 8 weeks | Active
+
+========== LEARNTRACK MENU ==========
+1. Add Student
+2. List Students
+3. Add Course
+4. List Courses
+5. Enroll Student
+6. View Student Enrollments
+7. Complete Enrollment
+8. Cancel Enrollment
+0. Exit
+=====================================
+Enter your choice: 5
+
+--- ENROLL STUDENT ---
+Enter student ID: 101
+Enter course ID: 501
+Student enrolled successfully!
+Enrollment ID: 1001 | Student ID: 101 | Course ID: 501 | Date: 2026-12-05 | Status: ACTIVE
+
+========== LEARNTRACK MENU ==========
+1. Add Student
+2. List Students
+3. Add Course
+4. List Courses
+5. Enroll Student
+6. View Student Enrollments
+7. Complete Enrollment
+8. Cancel Enrollment
+0. Exit
+=====================================
+Enter your choice: 6
+
+--- VIEW STUDENT ENROLLMENTS ---
+Enter student ID: 101
+Enrollments for: Student: Abinash Mishra
+Enrollment ID: 1001 | Student ID: 101 | Course ID: 501 | Date: 2026-12-05 | Status: ACTIVE
+
+========== LEARNTRACK MENU ==========
+1. Add Student
+2. List Students
+3. Add Course
+4. List Courses
+5. Enroll Student
+6. View Student Enrollments
+7. Complete Enrollment
+8. Cancel Enrollment
+0. Exit
+=====================================
+Enter your choice: 0
+Thank you for using LearnTrack!
